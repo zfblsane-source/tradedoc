@@ -1,17 +1,17 @@
 {
-  "version": "1.2.6",
-  "date": "2026-12-04",
-  "downloadUrl": "https://github.com/zfblsane-source/tradedoc/releases/download/v1.2.6/tradedoc-setup-1.2.6.exe",
+  "version": "1.2.8",
+  "date": "2026-12-07",
+  "downloadUrl": "https://github.com/zfblsane-source/tradedoc/releases/download/v1.2.8/%E5%A4%96%E8%B4%B8%E5%8D%95%E8%AF%81%E9%80%9A_%E5%AE%89%E8%A3%85%E5%8C%85_1.2.8.exe",
   "sizeMB": 79,
   "notes": {
-    "fix": [
-      "修复合并导出后输入框短时无法输入的问题"
-    ],
+    "fix": [],
     "improve": [
-      "异常报告堆栈自动脱敏，不再显示本机路径与用户名"
+      "授权状态与授权管理集中到启动窗口和顶部菜单"
     ],
     "feature": [
-      "新增启动时自动检查更新，更新内容按 BUG 修复 / 交互提升 / 新功能 分类展示"
+      "新增一机一码授权：授权码加密签名并与电脑硬件绑定，没有授权码软件不可用"
     ]
-  }
+  },
+  "downloadUrlMacX64": "https://github.com/zfblsane-source/tradedoc/releases/download/v1.2.8/%E5%A4%96%E8%B4%B8%E5%8D%95%E8%AF%81%E9%80%9A_macOS_x64_1.2.8.zip",
+  "downloadUrlMacArm64": "https://github.com/zfblsane-source/tradedoc/releases/download/v1.2.8/%E5%A4%96%E8%B4%B8%E5%8D%95%E8%AF%81%E9%80%9A_macOS_arm64_1.2.8.zip"
 }
