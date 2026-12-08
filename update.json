@@ -1,7 +1,7 @@
 {
   "version": "1.2.8",
   "date": "2026-12-07",
-  "downloadUrl": "https://github.com/zfblsane-source/tradedoc/releases/download/v1.2.8/%E5%A4%96%E8%B4%B8%E5%8D%95%E8%AF%81%E9%80%9A_%E5%AE%89%E8%A3%85%E5%8C%85_1.2.8.exe",
+  "downloadUrl": "https://github.com/zfblsane-source/tradedoc/releases/download/v1.2.8/_._1.2.8.exe",
   "sizeMB": 79,
   "notes": {
     "fix": [],
@@ -12,6 +12,6 @@
       "新增一机一码授权：授权码加密签名并与电脑硬件绑定，没有授权码软件不可用"
     ]
   },
-  "downloadUrlMacX64": "https://github.com/zfblsane-source/tradedoc/releases/download/v1.2.8/%E5%A4%96%E8%B4%B8%E5%8D%95%E8%AF%81%E9%80%9A_macOS_x64_1.2.8.zip",
-  "downloadUrlMacArm64": "https://github.com/zfblsane-source/tradedoc/releases/download/v1.2.8/%E5%A4%96%E8%B4%B8%E5%8D%95%E8%AF%81%E9%80%9A_macOS_arm64_1.2.8.zip"
+  "downloadUrlMacX64": "https://github.com/zfblsane-source/tradedoc/releases/download/v1.2.8/_macOS_x64_1.2.8.zip",
+  "downloadUrlMacArm64": "https://github.com/zfblsane-source/tradedoc/releases/download/v1.2.8/_macOS_arm64_1.2.8.zip"
 }
